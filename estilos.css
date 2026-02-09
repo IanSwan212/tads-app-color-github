@@ -1,0 +1,1095 @@
+/* ============================================
+   TEMA AÑO NUEVO CHINO DEL CABALLO 2026
+   Diseño Profesional y Realista
+   ============================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --chinese-red: #C8102E;
+    --deep-red: #8B0000;
+    --gold: #FFD700;
+    --light-gold: #FFF8DC;
+    --dark-gold: #B8860B;
+    --cream: #FFF5E1;
+}
+
+body {
+    background-image: 
+        linear-gradient(rgba(139, 0, 0, 0.4), rgba(200, 16, 46, 0.5)),
+        url('https://images.unsplash.com/photo-1548979437-f944cddfb48a?w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    font-family: 'Crimson Text', 'Noto Serif SC', serif;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* ============================================
+   FAROLES CHINOS REALISTAS
+   ============================================ */
+
+.lantern {
+    position: fixed;
+    width: 80px;
+    height: 100px;
+    background: 
+        radial-gradient(ellipse at 30% 30%, rgba(255, 100, 100, 0.9), transparent 70%),
+        linear-gradient(to bottom, 
+            #FF0000 0%, 
+            #DC143C 20%,
+            #C8102E 40%,
+            #8B0000 60%,
+            #C8102E 80%,
+            #FF0000 100%
+        );
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    top: 50px;
+    z-index: 100;
+    box-shadow: 
+        inset -5px -15px 25px rgba(0, 0, 0, 0.6),
+        inset 5px 5px 15px rgba(255, 100, 100, 0.4),
+        0 0 40px rgba(255, 215, 0, 0.6),
+        0 0 60px rgba(255, 0, 0, 0.4),
+        0 20px 40px rgba(0, 0, 0, 0.5);
+    animation: lanternSwing 4s ease-in-out infinite;
+    filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.5));
+}
+
+.lantern::before {
+    content: '福';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--gold);
+    font-size: 36px;
+    font-weight: 900;
+    font-family: 'Noto Serif SC', serif;
+    text-shadow: 
+        2px 2px 4px rgba(0, 0, 0, 0.9),
+        0 0 10px rgba(255, 215, 0, 0.5);
+    letter-spacing: 2px;
+}
+
+.lantern::after {
+    content: '';
+    position: absolute;
+    bottom: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 20px;
+    background: linear-gradient(to bottom, #8B0000, transparent);
+    box-shadow: 0 0 5px rgba(255, 215, 0, 0.5);
+}
+
+.lantern-left {
+    left: 5%;
+    animation-delay: 0s;
+}
+
+.lantern-right {
+    right: 5%;
+    animation-delay: 1.5s;
+}
+
+.lantern-left-top {
+    left: 15%;
+    top: 20%;
+    animation-delay: 0.75s;
+}
+
+.lantern-right-top {
+    right: 15%;
+    top: 20%;
+    animation-delay: 2.25s;
+}
+
+@keyframes lanternSwing {
+    0%, 100% { 
+        transform: rotate(-3deg) translateY(0px);
+        filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.5));
+    }
+    25% {
+        transform: rotate(2deg) translateY(-8px);
+        filter: drop-shadow(0 0 25px rgba(255, 215, 0, 0.6));
+    }
+    50% { 
+        transform: rotate(3deg) translateY(-12px);
+        filter: drop-shadow(0 0 30px rgba(255, 215, 0, 0.7));
+    }
+    75% {
+        transform: rotate(-2deg) translateY(-8px);
+        filter: drop-shadow(0 0 25px rgba(255, 215, 0, 0.6));
+    }
+}
+
+/* Mini faroles con mejor realismo */
+.mini-lantern {
+    position: fixed;
+    width: 50px;
+    height: 60px;
+    background: 
+        radial-gradient(ellipse at 30% 30%, rgba(255, 100, 100, 0.8), transparent 70%),
+        linear-gradient(to bottom, 
+            #FF0000 0%, 
+            #DC143C 25%,
+            #8B0000 50%,
+            #DC143C 75%,
+            #FF0000 100%
+        );
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    z-index: 99;
+    box-shadow: 
+        inset -3px -10px 15px rgba(0, 0, 0, 0.5),
+        inset 3px 3px 10px rgba(255, 100, 100, 0.3),
+        0 0 25px rgba(255, 215, 0, 0.5),
+        0 0 40px rgba(255, 0, 0, 0.3),
+        0 15px 30px rgba(0, 0, 0, 0.4);
+    animation: lanternSwing 3.5s ease-in-out infinite;
+}
+
+.mini-lantern::before {
+    content: '春';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--gold);
+    font-size: 22px;
+    font-weight: 900;
+    font-family: 'Noto Serif SC', serif;
+    text-shadow: 
+        1px 1px 3px rgba(0, 0, 0, 0.9),
+        0 0 8px rgba(255, 215, 0, 0.4);
+}
+
+.mini-lantern-1 {
+    left: 2%;
+    top: 60%;
+    animation-delay: 0.5s;
+}
+
+.mini-lantern-2 {
+    right: 2%;
+    top: 65%;
+    animation-delay: 2s;
+}
+
+.mini-lantern-3 {
+    left: 8%;
+    top: 80%;
+    animation-delay: 1s;
+}
+
+.mini-lantern-4 {
+    right: 8%;
+    top: 75%;
+    animation-delay: 2.5s;
+}
+
+/* ============================================
+   PÉTALOS Y ELEMENTOS FLOTANTES REALISTAS
+   ============================================ */
+
+.petals-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.petal {
+    position: absolute;
+    font-size: 26px;
+    opacity: 0.85;
+    animation: fallRealistic 12s ease-in infinite;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+.petal:nth-child(odd) {
+    animation-duration: 14s;
+}
+
+.petal:nth-child(3n) {
+    animation-duration: 10s;
+}
+
+.petal:nth-child(1) { left: 5%; animation-delay: 0s; }
+.petal:nth-child(2) { left: 15%; animation-delay: 2s; }
+.petal:nth-child(3) { left: 25%; animation-delay: 4s; }
+.petal:nth-child(4) { left: 35%; animation-delay: 1s; }
+.petal:nth-child(5) { left: 45%; animation-delay: 3s; }
+.petal:nth-child(6) { left: 55%; animation-delay: 5s; }
+.petal:nth-child(7) { left: 65%; animation-delay: 6s; }
+.petal:nth-child(8) { left: 75%; animation-delay: 7s; }
+.petal:nth-child(9) { left: 85%; animation-delay: 1.5s; }
+.petal:nth-child(10) { left: 95%; animation-delay: 3.5s; }
+.petal:nth-child(11) { left: 10%; animation-delay: 8s; }
+.petal:nth-child(12) { left: 30%; animation-delay: 9s; }
+.petal:nth-child(13) { left: 50%; animation-delay: 0.5s; }
+.petal:nth-child(14) { left: 70%; animation-delay: 2.5s; }
+.petal:nth-child(15) { left: 80%; animation-delay: 4.5s; }
+.petal:nth-child(16) { left: 90%; animation-delay: 6.5s; }
+
+.petal:nth-child(1)::before { content: '🌸'; }
+.petal:nth-child(2)::before { content: '🏮'; }
+.petal:nth-child(3)::before { content: '🧧'; }
+.petal:nth-child(4)::before { content: '🌸'; }
+.petal:nth-child(5)::before { content: '🏮'; }
+.petal:nth-child(6)::before { content: '🧧'; }
+.petal:nth-child(7)::before { content: '✨'; }
+.petal:nth-child(8)::before { content: '🎆'; }
+.petal:nth-child(9)::before { content: '🌺'; }
+.petal:nth-child(10)::before { content: '🎊'; }
+.petal:nth-child(11)::before { content: '🌸'; }
+.petal:nth-child(12)::before { content: '🎋'; }
+.petal:nth-child(13)::before { content: '🏮'; }
+.petal:nth-child(14)::before { content: '💫'; }
+.petal:nth-child(15)::before { content: '🧧'; }
+.petal:nth-child(16)::before { content: '🎆'; }
+
+@keyframes fallRealistic {
+    0% {
+        transform: translateY(-120px) translateX(0) rotate(0deg) scale(0.8);
+        opacity: 0;
+    }
+    5% {
+        opacity: 0.85;
+    }
+    25% {
+        transform: translateY(25vh) translateX(30px) rotate(90deg) scale(1);
+    }
+    50% {
+        transform: translateY(50vh) translateX(-20px) rotate(180deg) scale(0.95);
+    }
+    75% {
+        transform: translateY(75vh) translateX(40px) rotate(270deg) scale(1.05);
+    }
+    95% {
+        opacity: 0.85;
+    }
+    100% {
+        transform: translateY(110vh) translateX(-10px) rotate(360deg) scale(0.9);
+        opacity: 0;
+    }
+}
+
+/* ============================================
+   FUEGOS ARTIFICIALES REALISTAS
+   ============================================ */
+
+.fireworks-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.firework {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    animation: fireworkExplodeRealistic 4s ease-out infinite;
+}
+
+.firework:nth-child(1) {
+    top: 20%;
+    left: 20%;
+    animation-delay: 0s;
+    box-shadow: 
+        0 0 40px 15px rgba(255, 215, 0, 0.9),
+        0 0 70px 30px rgba(255, 100, 0, 0.7),
+        0 0 100px 40px rgba(255, 255, 255, 0.5);
+}
+
+.firework:nth-child(2) {
+    top: 30%;
+    right: 20%;
+    animation-delay: 2s;
+    box-shadow: 
+        0 0 40px 15px rgba(255, 50, 50, 0.9),
+        0 0 70px 30px rgba(255, 0, 0, 0.7),
+        0 0 100px 40px rgba(255, 200, 200, 0.5);
+}
+
+.firework:nth-child(3) {
+    top: 60%;
+    left: 30%;
+    animation-delay: 4s;
+    box-shadow: 
+        0 0 40px 15px rgba(100, 255, 100, 0.9),
+        0 0 70px 30px rgba(0, 255, 0, 0.7),
+        0 0 100px 40px rgba(200, 255, 200, 0.5);
+}
+
+.firework:nth-child(4) {
+    top: 70%;
+    right: 30%;
+    animation-delay: 6s;
+    box-shadow: 
+        0 0 40px 15px rgba(255, 150, 255, 0.9),
+        0 0 70px 30px rgba(255, 0, 255, 0.7),
+        0 0 100px 40px rgba(255, 200, 255, 0.5);
+}
+
+@keyframes fireworkExplodeRealistic {
+    0% {
+        transform: scale(0) rotate(0deg);
+        opacity: 0;
+    }
+    5% {
+        transform: scale(0.5) rotate(45deg);
+        opacity: 1;
+    }
+    40% {
+        transform: scale(35) rotate(180deg);
+        opacity: 0.9;
+    }
+    70% {
+        transform: scale(50) rotate(270deg);
+        opacity: 0.4;
+    }
+    100% {
+        transform: scale(70) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* ============================================
+   TARJETA PRINCIPAL PROFESIONAL
+   ============================================ */
+
+.chinese-card {
+    border-radius: 25px;
+    border: 6px solid var(--gold);
+    background: 
+        linear-gradient(135deg, 
+            rgba(255, 250, 240, 0.98) 0%, 
+            rgba(255, 248, 220, 0.98) 50%, 
+            rgba(255, 245, 225, 0.98) 100%
+        );
+    box-shadow: 
+        0 20px 60px rgba(0, 0, 0, 0.6),
+        inset 0 0 40px rgba(255, 215, 0, 0.2),
+        0 0 120px rgba(255, 215, 0, 0.4),
+        0 0 150px rgba(200, 16, 46, 0.3);
+    position: relative;
+    z-index: 10;
+    animation: cardFloatProfessional 6s ease-in-out infinite;
+    backdrop-filter: blur(10px);
+}
+
+@keyframes cardFloatProfessional {
+    0%, 100% {
+        transform: translateY(0px) scale(1);
+        box-shadow: 
+            0 20px 60px rgba(0, 0, 0, 0.6),
+            inset 0 0 40px rgba(255, 215, 0, 0.2),
+            0 0 120px rgba(255, 215, 0, 0.4);
+    }
+    50% {
+        transform: translateY(-15px) scale(1.01);
+        box-shadow: 
+            0 35px 80px rgba(0, 0, 0, 0.7),
+            inset 0 0 50px rgba(255, 215, 0, 0.3),
+            0 0 150px rgba(255, 215, 0, 0.6);
+    }
+}
+
+.card-header {
+    background: linear-gradient(135deg, 
+        var(--chinese-red) 0%, 
+        var(--deep-red) 50%,
+        var(--chinese-red) 100%
+    );
+    color: var(--gold);
+    border-radius: 19px 19px 0 0 !important;
+    padding: 2.5rem 1.5rem;
+    border-bottom: 4px solid var(--gold);
+    position: relative;
+    box-shadow: 
+        inset 0 2px 10px rgba(255, 215, 0, 0.3),
+        0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.chinese-decoration {
+    font-size: 2.5rem;
+    display: inline-block;
+    animation: decorationPulse 3s ease-in-out infinite;
+    filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.6));
+}
+
+@keyframes decorationPulse {
+    0%, 100% { 
+        transform: scale(1) rotate(0deg);
+        filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.6));
+    }
+    50% { 
+        transform: scale(1.15) rotate(5deg);
+        filter: drop-shadow(0 0 20px rgba(255, 215, 0, 0.9));
+    }
+}
+
+.chinese-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    font-family: 'Cinzel', 'Noto Serif SC', serif;
+    text-shadow: 
+        3px 3px 6px rgba(0, 0, 0, 0.7),
+        0 0 20px rgba(255, 215, 0, 0.5);
+    margin: 1rem 0;
+    letter-spacing: 2px;
+}
+
+.chinese-subtitle {
+    font-size: 1.1rem;
+    color: var(--light-gold);
+    font-family: 'Crimson Text', serif;
+    font-style: italic;
+    text-shadow: 
+        2px 2px 4px rgba(0, 0, 0, 0.7),
+        0 0 10px rgba(255, 215, 0, 0.4);
+    letter-spacing: 1px;
+}
+
+.chinese-body {
+    background: 
+        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150"><text x="50%" y="50%" text-anchor="middle" font-size="80" opacity="0.03" fill="%23C8102E" font-weight="900">福</text></svg>'),
+        linear-gradient(135deg, 
+            rgba(255, 250, 240, 0.5) 0%, 
+            rgba(255, 248, 220, 0.5) 100%
+        );
+    background-size: 250px, cover;
+    background-repeat: repeat;
+    padding: 2.5rem;
+}
+
+/* ============================================
+   RECUADRO DE COLOR MEJORADO
+   ============================================ */
+
+.color-display-wrapper {
+    position: relative;
+    margin-bottom: 2rem;
+    padding: 15px;
+}
+
+.corner-decoration {
+    position: absolute;
+    font-size: 1.8rem;
+    z-index: 5;
+    animation: cornerRotate 5s linear infinite;
+    filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.6));
+}
+
+@keyframes cornerRotate {
+    from { 
+        transform: rotate(0deg) scale(1);
+        filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.6));
+    }
+    50% {
+        transform: rotate(180deg) scale(1.2);
+        filter: drop-shadow(0 0 15px rgba(255, 215, 0, 0.9));
+    }
+    to { 
+        transform: rotate(360deg) scale(1);
+        filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.6));
+    }
+}
+
+.top-left { top: -5px; left: -5px; }
+.top-right { top: -5px; right: -5px; }
+.bottom-left { bottom: 15px; left: -5px; }
+.bottom-right { bottom: 15px; right: -5px; }
+
+.color-box {
+    width: 100%;
+    height: 240px;
+    border: 6px solid var(--gold);
+    border-radius: 20px;
+    background-color: #000000;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 
+        0 10px 30px rgba(0, 0, 0, 0.5),
+        inset 0 0 40px rgba(255, 215, 0, 0.2),
+        0 0 60px rgba(255, 215, 0, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.color-box::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(
+        45deg, 
+        transparent 30%, 
+        rgba(255, 215, 0, 0.15) 45%,
+        rgba(255, 215, 0, 0.25) 50%, 
+        rgba(255, 215, 0, 0.15) 55%,
+        transparent 70%
+    );
+    animation: shimmerRealistic 4s infinite;
+}
+
+@keyframes shimmerRealistic {
+    0% { 
+        transform: translateX(-100%) translateY(-100%) rotate(45deg);
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% { 
+        transform: translateX(100%) translateY(100%) rotate(45deg);
+        opacity: 0;
+    }
+}
+
+.horse-emoji {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 5rem;
+    opacity: 0.2;
+    animation: horseGallopRealistic 3s ease-in-out infinite;
+    filter: drop-shadow(0 0 20px rgba(0, 0, 0, 0.5));
+}
+
+@keyframes horseGallopRealistic {
+    0%, 100% { 
+        transform: translate(-50%, -50%) scale(1) rotate(-2deg);
+        opacity: 0.2;
+    }
+    25% {
+        transform: translate(-48%, -52%) scale(1.05) rotate(1deg);
+        opacity: 0.25;
+    }
+    50% { 
+        transform: translate(-50%, -54%) scale(1.1) rotate(0deg);
+        opacity: 0.3;
+    }
+    75% {
+        transform: translate(-52%, -52%) scale(1.05) rotate(-1deg);
+        opacity: 0.25;
+    }
+}
+
+/* ============================================
+   CÓDIGOS DE COLOR PROFESIONALES
+   ============================================ */
+
+.codes-section {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+}
+
+.code-card {
+    background: linear-gradient(135deg, 
+        var(--chinese-red) 0%, 
+        var(--deep-red) 100%
+    );
+    border: 4px solid var(--gold);
+    border-radius: 15px;
+    padding: 1rem 2rem;
+    box-shadow: 
+        0 6px 20px rgba(0, 0, 0, 0.4),
+        inset 0 2px 10px rgba(255, 100, 100, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.code-card:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 
+        0 10px 30px rgba(0, 0, 0, 0.5),
+        inset 0 2px 15px rgba(255, 100, 100, 0.3);
+}
+
+.code-label {
+    font-size: 0.9rem;
+    color: var(--gold);
+    font-weight: 700;
+    font-family: 'Cinzel', serif;
+    margin-bottom: 0.4rem;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.code-value {
+    font-size: 1.2rem;
+    color: #FFF;
+    font-weight: 700;
+    font-family: 'Courier New', monospace;
+    text-shadow: 
+        2px 2px 4px rgba(0, 0, 0, 0.7),
+        0 0 10px rgba(255, 215, 0, 0.3);
+}
+
+/* ============================================
+   DIVISOR DECORATIVO PROFESIONAL
+   ============================================ */
+
+.divider {
+    text-align: center;
+    margin: 2.5rem 0 2rem;
+    position: relative;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 35%;
+    height: 3px;
+    background: linear-gradient(
+        to right, 
+        transparent, 
+        var(--gold) 20%,
+        var(--chinese-red) 50%,
+        var(--gold) 80%,
+        transparent
+    );
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+.divider::before { left: 0; }
+.divider::after { right: 0; }
+
+.divider span {
+    background: var(--cream);
+    padding: 0.5rem 1.5rem;
+    color: var(--chinese-red);
+    font-weight: 700;
+    font-size: 1.2rem;
+    font-family: 'Cinzel', serif;
+    border: 2px solid var(--gold);
+    border-radius: 25px;
+    box-shadow: 
+        0 4px 15px rgba(0, 0, 0, 0.2),
+        inset 0 0 10px rgba(255, 215, 0, 0.1);
+    letter-spacing: 2px;
+}
+
+/* ============================================
+   CONTROLES RGB PROFESIONALES
+   ============================================ */
+
+.control-wrapper {
+    background: linear-gradient(135deg, 
+        rgba(255, 255, 255, 0.7) 0%, 
+        rgba(255, 250, 240, 0.7) 100%
+    );
+    padding: 1.3rem;
+    border-radius: 15px;
+    border: 3px solid var(--gold);
+    box-shadow: 
+        0 4px 15px rgba(0, 0, 0, 0.2),
+        inset 0 2px 10px rgba(255, 215, 0, 0.1);
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+}
+
+.control-wrapper:hover {
+    transform: translateX(5px);
+    box-shadow: 
+        0 6px 20px rgba(0, 0, 0, 0.3),
+        inset 0 2px 15px rgba(255, 215, 0, 0.2);
+}
+
+.chinese-label {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    margin-bottom: 0.7rem;
+}
+
+.color-icon {
+    font-size: 1.8rem;
+    animation: iconBounce 2.5s ease-in-out infinite;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+@keyframes iconBounce {
+    0%, 100% { 
+        transform: translateY(0) scale(1);
+    }
+    50% { 
+        transform: translateY(-7px) scale(1.1);
+    }
+}
+
+.color-name {
+    font-size: 1.15rem;
+    color: var(--deep-red);
+    font-weight: 700;
+    font-family: 'Cinzel', serif;
+    letter-spacing: 1px;
+}
+
+/* Sliders personalizados profesionales */
+.form-range {
+    cursor: pointer;
+    height: 12px;
+    border-radius: 10px;
+}
+
+.red-slider {
+    background: linear-gradient(to right, #000 0%, #FF0000 100%);
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.green-slider {
+    background: linear-gradient(to right, #000 0%, #00FF00 100%);
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.blue-slider {
+    background: linear-gradient(to right, #000 0%, #0000FF 100%);
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.form-range::-webkit-slider-thumb {
+    width: 24px;
+    height: 24px;
+    background: radial-gradient(circle, var(--gold) 40%, var(--dark-gold) 100%);
+    border: 4px solid var(--deep-red);
+    cursor: pointer;
+    box-shadow: 
+        0 0 15px rgba(255, 215, 0, 0.8),
+        0 4px 10px rgba(0, 0, 0, 0.4);
+    transition: all 0.2s ease;
+}
+
+.form-range::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+    box-shadow: 
+        0 0 25px rgba(255, 215, 0, 1),
+        0 6px 15px rgba(0, 0, 0, 0.5);
+}
+
+.form-range::-moz-range-thumb {
+    width: 24px;
+    height: 24px;
+    background: radial-gradient(circle, var(--gold) 40%, var(--dark-gold) 100%);
+    border: 4px solid var(--deep-red);
+    cursor: pointer;
+    box-shadow: 
+        0 0 15px rgba(255, 215, 0, 0.8),
+        0 4px 10px rgba(0, 0, 0, 0.4);
+    transition: all 0.2s ease;
+}
+
+.form-range::-moz-range-thumb:hover {
+    transform: scale(1.2);
+    box-shadow: 
+        0 0 25px rgba(255, 215, 0, 1),
+        0 6px 15px rgba(0, 0, 0, 0.5);
+}
+
+/* Inputs numéricos profesionales */
+.chinese-input {
+    text-align: center;
+    font-weight: 700;
+    font-size: 1.2rem;
+    border: 3px solid var(--gold);
+    background: linear-gradient(135deg, #FFF 0%, #FFF8DC 100%);
+    color: var(--deep-red);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    font-family: 'Courier New', monospace;
+    box-shadow: 
+        inset 0 2px 5px rgba(0, 0, 0, 0.1),
+        0 2px 10px rgba(255, 215, 0, 0.2);
+}
+
+.chinese-input:focus {
+    outline: none;
+    box-shadow: 
+        0 0 20px rgba(255, 215, 0, 0.9),
+        inset 0 2px 5px rgba(0, 0, 0, 0.1);
+    border-color: var(--chinese-red);
+    transform: scale(1.05);
+}
+
+/* ============================================
+   BOTÓN REINICIAR PROFESIONAL
+   ============================================ */
+
+.btn-chinese {
+    background: linear-gradient(135deg, 
+        var(--chinese-red) 0%, 
+        var(--deep-red) 50%,
+        var(--chinese-red) 100%
+    );
+    color: var(--gold);
+    border: 4px solid var(--gold);
+    padding: 1rem 3rem;
+    font-size: 1.3rem;
+    font-weight: 700;
+    font-family: 'Cinzel', serif;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 
+        0 6px 20px rgba(200, 16, 46, 0.6),
+        inset 0 2px 10px rgba(255, 100, 100, 0.2);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    letter-spacing: 2px;
+}
+
+.btn-chinese:hover {
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 
+        0 12px 35px rgba(200, 16, 46, 0.8),
+        inset 0 2px 15px rgba(255, 100, 100, 0.3),
+        0 0 40px rgba(255, 215, 0, 0.6);
+    background: linear-gradient(135deg, 
+        #FF1744 0%, 
+        var(--chinese-red) 50%,
+        #FF1744 100%
+    );
+}
+
+.btn-chinese:active {
+    transform: translateY(-2px) scale(1.05);
+}
+
+.btn-icon {
+    animation: iconRotate 3s linear infinite;
+    font-size: 1.4rem;
+}
+
+@keyframes iconRotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* ============================================
+   PIE DE PÁGINA PROFESIONAL
+   ============================================ */
+
+.chinese-footer {
+    position: relative;
+    z-index: 10;
+    margin-bottom: 2rem;
+}
+
+.footer-content {
+    background: linear-gradient(135deg, 
+        rgba(200, 16, 46, 0.95) 0%, 
+        rgba(139, 0, 0, 0.95) 100%
+    );
+    border: 4px solid var(--gold);
+    border-radius: 20px;
+    padding: 2rem;
+    box-shadow: 
+        0 10px 40px rgba(0, 0, 0, 0.5),
+        inset 0 2px 20px rgba(255, 100, 100, 0.2),
+        0 0 60px rgba(255, 215, 0, 0.3);
+    backdrop-filter: blur(10px);
+    color: var(--gold);
+}
+
+.footer-top {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.footer-dragon {
+    font-size: 3rem;
+    animation: dragonFloat 3s ease-in-out infinite;
+    filter: drop-shadow(0 0 15px rgba(255, 215, 0, 0.6));
+}
+
+@keyframes dragonFloat {
+    0%, 100% { 
+        transform: translateY(0) rotate(-5deg) scale(1);
+    }
+    50% { 
+        transform: translateY(-10px) rotate(5deg) scale(1.1);
+    }
+}
+
+.footer-text {
+    text-align: center;
+}
+
+.footer-title {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 2rem;
+    font-weight: 900;
+    margin: 0;
+    text-shadow: 
+        3px 3px 6px rgba(0, 0, 0, 0.7),
+        0 0 20px rgba(255, 215, 0, 0.5);
+    letter-spacing: 3px;
+}
+
+.footer-subtitle {
+    font-family: 'Cinzel', serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0.5rem 0 0;
+    color: var(--light-gold);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+    letter-spacing: 1px;
+}
+
+.footer-divider {
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(
+        to right,
+        transparent,
+        var(--gold) 20%,
+        var(--gold) 80%,
+        transparent
+    );
+    margin: 1.5rem 0;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+.footer-info {
+    text-align: center;
+    margin: 1.5rem 0;
+    font-family: 'Crimson Text', serif;
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--light-gold);
+}
+
+.footer-info p {
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.footer-info strong {
+    color: var(--gold);
+    font-weight: 700;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 2px solid rgba(255, 215, 0, 0.3);
+    font-family: 'Crimson Text', serif;
+    font-size: 0.95rem;
+    color: var(--light-gold);
+}
+
+.footer-bottom p {
+    margin: 0.3rem 0;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.6);
+}
+
+.footer-year {
+    font-size: 0.9rem;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+@media (max-width: 768px) {
+    .lantern {
+        width: 60px;
+        height: 75px;
+    }
+    
+    .lantern::before {
+        font-size: 26px;
+    }
+    
+    .mini-lantern {
+        width: 40px;
+        height: 50px;
+    }
+    
+    .mini-lantern::before {
+        font-size: 18px;
+    }
+    
+    .chinese-title {
+        font-size: 1.6rem;
+    }
+    
+    .chinese-subtitle {
+        font-size: 0.95rem;
+    }
+    
+    .color-box {
+        height: 180px;
+    }
+    
+    .horse-emoji {
+        font-size: 3.5rem;
+    }
+    
+    .control-wrapper {
+        padding: 1rem;
+    }
+    
+    .codes-section {
+        gap: 1rem;
+    }
+    
+    .code-card {
+        padding: 0.8rem 1.5rem;
+    }
+    
+    .btn-chinese {
+        padding: 0.8rem 2rem;
+        font-size: 1.1rem;
+    }
+    
+    .footer-dragon {
+        font-size: 2rem;
+    }
+    
+    .footer-title {
+        font-size: 1.5rem;
+    }
+    
+    .footer-subtitle {
+        font-size: 0.95rem;
+    }
+    
+    .footer-info {
+        font-size: 0.9rem;
+    }
+}
